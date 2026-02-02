@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background: #f5f6fa;
+    display: flex;
+    justify-content: center;
+    padding: 60px 16px;
+}
+
+.container {
+    width: 100%;
+    max-width: 720px;
+    background: #f6feff;
+    border-radius: 18px;
+    box-shadow: 0 25px 60px rgba(15, 23, 42, 0.1);
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #111827;
+}
+
+header p {
+    margin-top: 6px;
+    color: #6b7280;
+}
+
+form {
+    display: flex;
+    gap: 16px;
+    margin: 32px 0;
+    flex-wrap: wrap;
+}
+
+form input {
+    flex: 1;
+    min-width: 220px;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+form button {
+    background: #007dbb;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+form button:hover {
+    background: #007dbb82;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    text-align: left;
+    font-size: 15px;
+    color: #6b7280;
+    padding: 12px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tbody td {
+    padding: 16px 0;
+    border-bottom: 1px solid #f3f4f6;
+    font-size: 16px;
+    color: #111827;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
